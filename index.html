@@ -1,0 +1,1678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>A Letter For You</title>
+
+
+<!-- GOOGLE FONTS -->
+
+<link rel="preconnect"
+      href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin>
+
+<link
+href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@400;500;600&display=swap"
+rel="stylesheet">
+
+
+<style>
+
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #dff2ff,
+            #c7e6f8,
+            #b5dced
+        );
+
+    color:
+        #385b70;
+}
+
+
+/* =====================================================
+   BLUE BACKGROUND
+===================================================== */
+
+.background {
+
+    position: fixed;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+
+.background::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 450px;
+
+    height: 450px;
+
+    top: -200px;
+
+    left: -180px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.5
+        );
+
+    filter:
+        blur(60px);
+}
+
+
+.background::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 400px;
+
+    height: 400px;
+
+    right: -180px;
+
+    bottom: -150px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(
+            117,
+            183,
+            218,
+            0.3
+        );
+
+    filter:
+        blur(70px);
+}
+
+
+/* =====================================================
+   FLOATING PINK HEARTS
+===================================================== */
+
+.decoration {
+
+    position: fixed;
+
+    bottom: -50px;
+
+    z-index: 1;
+
+    pointer-events: none;
+
+    color:
+        #f3a6c8;
+
+    text-shadow:
+        0 0 8px
+        rgba(
+            243,
+            166,
+            200,
+            0.7
+        );
+
+    animation:
+        floatHeart
+        linear
+        infinite;
+}
+
+
+/* HEART 1 */
+
+.decoration.one {
+
+    left: 8%;
+
+    font-size: 22px;
+
+    animation-duration:
+        12s;
+}
+
+
+/* HEART 2 */
+
+.decoration.two {
+
+    left: 25%;
+
+    font-size: 14px;
+
+    animation-duration:
+        16s;
+
+    animation-delay:
+        3s;
+}
+
+
+/* HEART 3 */
+
+.decoration.three {
+
+    left: 70%;
+
+    font-size: 20px;
+
+    animation-duration:
+        14s;
+
+    animation-delay:
+        1s;
+}
+
+
+/* HEART 4 */
+
+.decoration.four {
+
+    left: 90%;
+
+    font-size: 13px;
+
+    animation-duration:
+        18s;
+
+    animation-delay:
+        5s;
+}
+
+
+/* FLOATING ANIMATION */
+
+@keyframes floatHeart {
+
+    0% {
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+        opacity:
+            0;
+
+    }
+
+
+    10% {
+
+        opacity:
+            0.8;
+
+    }
+
+
+    50% {
+
+        transform:
+            translateY(-50vh)
+            rotate(180deg);
+
+        opacity:
+            0.7;
+
+    }
+
+
+    100% {
+
+        transform:
+            translateY(-120vh)
+            rotate(360deg);
+
+        opacity:
+            0;
+
+    }
+
+}
+
+
+/* =====================================================
+   MAIN CONTAINER
+===================================================== */
+
+.wrapper {
+
+    position:
+        relative;
+
+    z-index:
+        2;
+
+    width:
+        100%;
+
+    min-height:
+        100vh;
+
+    padding:
+        70px 18px;
+
+    display:
+        flex;
+
+    justify-content:
+        center;
+}
+
+
+/* =====================================================
+   PAPER
+===================================================== */
+
+.paper {
+
+    position:
+        relative;
+
+    width:
+        min(
+            700px,
+            100%
+        );
+
+    min-height:
+        1500px;
+
+    padding:
+        65px 65px 100px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.96
+        );
+
+    border-radius:
+        4px;
+
+    box-shadow:
+
+        0
+        25px
+        80px
+        rgba(
+            49,
+            100,
+            132,
+            0.2
+        );
+
+    border:
+        1px solid
+        rgba(
+            91,
+            151,
+            187,
+            0.2
+        );
+
+    overflow:
+        hidden;
+}
+
+
+/* =====================================================
+   PAPER INNER BORDER
+===================================================== */
+
+.paper::before {
+
+    content:
+        "";
+
+    position:
+        absolute;
+
+    inset:
+        16px;
+
+    border:
+        1px solid
+        rgba(
+            99,
+            158,
+            190,
+            0.3
+        );
+
+    pointer-events:
+        none;
+}
+
+
+.paper::after {
+
+    content:
+        "";
+
+    position:
+        absolute;
+
+    inset:
+        23px;
+
+    border:
+        1px solid
+        rgba(
+            99,
+            158,
+            190,
+            0.12
+        );
+
+    pointer-events:
+        none;
+}
+
+
+/* =====================================================
+   PAPER CONTENT
+===================================================== */
+
+.paper-content {
+
+    position:
+        relative;
+
+    z-index:
+        3;
+}
+
+
+/* =====================================================
+   DATE
+===================================================== */
+
+.date {
+
+    text-align:
+        right;
+
+    margin-bottom:
+        55px;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        10px;
+
+    letter-spacing:
+        3px;
+
+    text-transform:
+        uppercase;
+
+    color:
+        #7298ad;
+}
+
+
+/* =====================================================
+   INTRODUCTION
+===================================================== */
+
+.intro {
+
+    margin-bottom:
+        100px;
+
+    text-align:
+        center;
+}
+
+
+.intro-small {
+
+    margin-bottom:
+        20px;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        10px;
+
+    letter-spacing:
+        4px;
+
+    text-transform:
+        uppercase;
+
+    color:
+        #769bad;
+}
+
+
+.intro-title {
+
+    font-family:
+        "Great Vibes",
+        cursive;
+
+    font-size:
+        clamp(
+            55px,
+            12vw,
+            90px
+        );
+
+    font-weight:
+        400;
+
+    color:
+        #4d819e;
+}
+
+
+.intro-line {
+
+    width:
+        70px;
+
+    height:
+        1px;
+
+    margin:
+        25px auto;
+
+    background:
+        #8db5c9;
+}
+
+
+/* =====================================================
+   GREETING
+===================================================== */
+
+.greeting {
+
+    margin-bottom:
+        30px;
+
+    font-family:
+        "Great Vibes",
+        cursive;
+
+    font-size:
+        clamp(
+            40px,
+            8vw,
+            58px
+        );
+
+    font-weight:
+        400;
+
+    color:
+        #4d819e;
+}
+
+
+/* =====================================================
+   MESSAGE
+===================================================== */
+
+.message {
+
+    font-size:
+        18px;
+
+    line-height:
+        2;
+
+    color:
+        #496879;
+}
+
+
+.message p {
+
+    margin-bottom:
+        25px;
+}
+
+
+/* =====================================================
+   DIVIDER
+===================================================== */
+
+.divider {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        15px;
+
+    margin:
+        100px 0;
+}
+
+
+.divider::before,
+.divider::after {
+
+    content:
+        "";
+
+    flex:
+        1;
+
+    height:
+        1px;
+
+    background:
+        rgba(
+            91,
+            151,
+            187,
+            0.25
+        );
+}
+
+
+.divider span {
+
+    color:
+        #f3a6c8;
+
+    font-size:
+        18px;
+
+    text-shadow:
+        0 0 5px
+        rgba(
+            243,
+            166,
+            200,
+            0.4
+        );
+}
+
+
+/* =====================================================
+   SECOND MESSAGE
+===================================================== */
+
+.second-message {
+
+    text-align:
+        center;
+
+    padding:
+        0 15px;
+}
+
+
+.second-message .small {
+
+    margin-bottom:
+        20px;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        10px;
+
+    letter-spacing:
+        4px;
+
+    text-transform:
+        uppercase;
+
+    color:
+        #769bad;
+}
+
+
+.second-message h2 {
+
+    margin-bottom:
+        30px;
+
+    font-family:
+        "Great Vibes",
+        cursive;
+
+    font-size:
+        clamp(
+            55px,
+            12vw,
+            90px
+        );
+
+    font-weight:
+        400;
+
+    color:
+        #4d819e;
+}
+
+
+.second-message p {
+
+    font-size:
+        18px;
+
+    line-height:
+        2;
+
+    color:
+        #496879;
+}
+
+
+/* =====================================================
+   WISH SECTION
+===================================================== */
+
+.wish-section {
+
+    margin-top:
+        120px;
+
+    text-align:
+        center;
+
+    padding:
+        50px 20px;
+}
+
+
+.wish-heart {
+
+    margin-bottom:
+        25px;
+
+    font-size:
+        40px;
+
+    color:
+        #f3a6c8;
+
+    text-shadow:
+        0 0 8px
+        rgba(
+            243,
+            166,
+            200,
+            0.6
+        );
+
+    animation:
+        heartbeat
+        2s
+        infinite;
+}
+
+
+@keyframes heartbeat {
+
+    0%,
+    100% {
+
+        transform:
+            scale(1);
+    }
+
+    50% {
+
+        transform:
+            scale(
+                1.15
+            );
+    }
+
+}
+
+
+.wish-section h2 {
+
+    font-family:
+        "Great Vibes",
+        cursive;
+
+    font-size:
+        clamp(
+            55px,
+            12vw,
+            90px
+        );
+
+    font-weight:
+        400;
+
+    color:
+        #4d819e;
+}
+
+
+.wish-section p {
+
+    margin-top:
+        30px;
+
+    font-size:
+        18px;
+
+    line-height:
+        2;
+
+    color:
+        #496879;
+}
+
+
+/* =====================================================
+   FINAL MESSAGE
+===================================================== */
+
+.final-section {
+
+    margin-top:
+        130px;
+
+    padding-top:
+        70px;
+
+    border-top:
+        1px solid
+        rgba(
+            91,
+            151,
+            187,
+            0.2
+        );
+
+    text-align:
+        center;
+}
+
+
+.final-section h2 {
+
+    font-family:
+        "Great Vibes",
+        cursive;
+
+    font-size:
+        clamp(
+            60px,
+            13vw,
+            100px
+        );
+
+    font-weight:
+        400;
+
+    color:
+        #4d819e;
+}
+
+
+.final-section p {
+
+    max-width:
+        500px;
+
+    margin:
+        30px auto 0;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        17px;
+
+    line-height:
+        2;
+
+    color:
+        #496879;
+}
+
+
+.signature {
+
+    margin-top:
+        50px;
+
+    font-family:
+        "Great Vibes",
+        cursive;
+
+    font-size:
+        45px;
+
+    color:
+        #4d819e;
+}
+
+
+.final-heart {
+
+    margin-top:
+        30px;
+
+    font-size:
+        28px;
+
+    color:
+        #f3a6c8;
+
+    text-shadow:
+        0 0 8px
+        rgba(
+            243,
+            166,
+            200,
+            0.6
+        );
+}
+
+
+/* =====================================================
+   SCROLL REVEAL ANIMATION
+===================================================== */
+
+.reveal {
+
+    opacity:
+        0;
+
+    transform:
+        translateY(
+            40px
+        );
+
+    transition:
+
+        opacity
+        1s
+        ease,
+
+        transform
+        1s
+        ease;
+}
+
+
+.reveal.visible {
+
+    opacity:
+        1;
+
+    transform:
+        translateY(
+            0
+        );
+}
+
+
+/* =====================================================
+   SCROLL INDICATOR
+===================================================== */
+
+.scroll-indicator {
+
+    position:
+        fixed;
+
+    bottom:
+        20px;
+
+    left:
+        50%;
+
+    transform:
+        translateX(
+            -50%
+        );
+
+    z-index:
+        10;
+
+    padding:
+        8px 15px;
+
+    border-radius:
+        20px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.5
+        );
+
+    backdrop-filter:
+        blur(
+            8px
+        );
+
+    color:
+        #527d94;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        9px;
+
+    letter-spacing:
+        2px;
+
+    text-transform:
+        uppercase;
+
+    transition:
+        opacity
+        0.5s
+        ease;
+}
+
+
+.scroll-indicator.hide {
+
+    opacity:
+        0;
+
+    pointer-events:
+        none;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (
+    max-width: 600px
+) {
+
+    .wrapper {
+
+        padding:
+            25px 10px;
+    }
+
+
+    .paper {
+
+        width:
+            100%;
+
+        min-height:
+            1400px;
+
+        padding:
+            50px 32px 80px;
+
+        border-radius:
+            3px;
+    }
+
+
+    .paper::before {
+
+        inset:
+            10px;
+    }
+
+
+    .paper::after {
+
+        inset:
+            16px;
+    }
+
+
+    .date {
+
+        margin-bottom:
+            45px;
+
+        font-size:
+            8px;
+    }
+
+
+    .intro {
+
+        margin-bottom:
+            80px;
+    }
+
+
+    .intro-title {
+
+        font-size:
+            65px;
+    }
+
+
+    .greeting {
+
+        font-size:
+            42px;
+    }
+
+
+    .message {
+
+        font-size:
+            16px;
+
+        line-height:
+            1.85;
+
+        text-align:
+            left;
+    }
+
+
+    .second-message {
+
+        padding:
+            0;
+    }
+
+
+    .second-message h2 {
+
+        font-size:
+            60px;
+    }
+
+
+    .second-message p {
+
+        font-size:
+            16px;
+
+        line-height:
+            1.85;
+    }
+
+
+    .wish-section p {
+
+        font-size:
+            16px;
+
+        line-height:
+            1.85;
+    }
+
+
+    .final-section p {
+
+        font-size:
+            15px;
+
+        line-height:
+            1.85;
+    }
+
+
+    .signature {
+
+        font-size:
+            38px;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL PHONES
+===================================================== */
+
+@media (
+    max-width: 380px
+) {
+
+    .paper {
+
+        padding:
+            45px 27px 70px;
+    }
+
+
+    .message {
+
+        font-size:
+            15px;
+    }
+
+
+    .intro-title {
+
+        font-size:
+            58px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     BLUE BACKGROUND
+===================================================== -->
+
+<div class="background"></div>
+
+
+<!-- =====================================================
+     FLOATING PINK HEARTS
+===================================================== -->
+
+<div class="decoration one">
+    ♡
+</div>
+
+<div class="decoration two">
+    ♥
+</div>
+
+<div class="decoration three">
+    ♡
+</div>
+
+<div class="decoration four">
+    ♥
+</div>
+
+
+
+<!-- =====================================================
+     SCROLL INDICATOR
+===================================================== -->
+
+<div
+    class="scroll-indicator"
+    id="scrollIndicator">
+
+    Scroll ↓
+
+</div>
+
+
+
+<!-- =====================================================
+     MAIN CONTAINER
+===================================================== -->
+
+<main class="wrapper">
+
+
+    <!-- =================================================
+         ONE LONG WHITE PAPER
+    ================================================= -->
+
+    <article class="paper">
+
+
+        <div class="paper-content">
+
+
+            <!-- =========================================
+                 INTRO
+            ========================================== -->
+
+            <section
+                class="intro reveal">
+
+
+                <div class="intro-small">
+
+                    happy third monthsary :)
+
+                </div>
+
+
+                <h1 class="intro-title">
+
+                   
+
+                </h1>
+
+
+                <div class="intro-line"></div>
+
+
+            </section>
+
+
+
+            <!-- =========================================
+                 DATE
+            ========================================== -->
+
+            <div class="date reveal">
+
+                July 23, 2026
+
+            </div>
+
+
+
+            <!-- =========================================
+                 FIRST MESSAGE
+            ========================================== -->
+
+            <section class="reveal">
+
+
+                <h2 class="greeting">
+
+                    hi bub,
+
+                </h2>
+
+
+                <div class="message">
+
+
+                    <p>
+
+                 hapi 3rd mantsssss !!!!! we made it in our first and second month and it still feels surreal. I barely noticed the time pass because being w u is just so TIMELESS ! I remember everything pa rin and felt right and even up until now. being with u is one of the best thing that’s ever happened to me, and it feels so good knowing you’re the one that’s loving and making me feel loved, honestly, being loved by u is such a joy 😢😢 & may we never get tired of choosing each other FOREVER because i wanna be with u for the rest of my life 😠 3 months may not seem so long pero believe me when I say you make time so short when I’m with u. thanks for being gentle and so patient with me hahahaha I like the way u handle me btw 😆
+
+                    </p>
+
+
+                    <p>
+
+                        if there's one thing I want
+                        you to know, it's that having you
+                        by my side is something I will
+                        always be thankful for kay God 
+
+                    </p>
+
+
+                    <p>
+
+                        you makes me so so happy kahit na sa maliliit na bagay and I know sometymes there are things in this world that are just so HARD to say outloud, not because they are not true but because sometimes words don't feel like they're enough :')
+
+                    </p>
+
+
+                    <p>
+
+                        baby, thank you for being you,
+
+                        <br><br>
+
+                        thank you for staying,
+
+                        <br><br>
+
+                        && thank you for becoming part of my story 😁
+
+                    </p>
+
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =========================================
+                 DIVIDER
+            ========================================== -->
+
+            <div class="divider reveal">
+
+                <span>
+
+                    ♡
+
+                </span>
+
+            </div>
+
+
+
+            <!-- =========================================
+                 SECOND MESSAGE
+            ========================================== -->
+
+            <section
+                class="second-message reveal">
+
+
+                <div class="small">
+
+                    If I could tell you one thing
+
+                </div>
+
+
+                <h2>
+
+                   
+
+                </h2>
+
+
+                <p>
+
+                    No matter how many days pass,
+                    no matter how much life changes,
+                    I hope we always manage to find our ways back to each other :')
+
+                </p>
+
+
+            </section>
+
+
+
+            <!-- =========================================
+                 SECOND DIVIDER
+            ========================================== -->
+
+            <div class="divider reveal">
+
+                <span>
+
+                    ✦
+
+                </span>
+
+            </div>
+
+
+
+            <!-- =========================================
+                 WISH
+            ========================================== -->
+
+            <section
+                class="wish-section reveal">
+
+
+                <div class="wish-heart">
+
+                    ♡
+
+                </div>
+
+
+                <h2>
+
+                   
+
+                </h2>
+
+
+                <p>
+
+                    happy 3rd bub
+                    <br><br>
+
+                  you make my heart so happy
+
+                    <br><br>
+
+                  
+                </p>
+
+
+            </section>
+
+
+
+            <!-- =========================================
+                 FINAL DIVIDER
+            ========================================== -->
+
+            <div class="divider reveal">
+
+                <span>
+
+                    ♡
+
+                </span>
+
+            </div>
+
+
+
+            <!-- =========================================
+                 FINAL MESSAGE
+            ========================================== -->
+
+            <section
+                class="final-section reveal">
+
+
+                <h2>
+
+                    you're my #1,
+
+                </h2>
+
+
+                <p>
+
+                
+
+                    <br><br>
+
+                    this is where I should end this na. pero hep hep hep, for the last time— thank you for being here, for stayinh, and syempre for being you. I may not say it palagi but just as you know you mean so much to me. xiempre nde tau perfect and hello for sure marami pa tayong magiging misunderstanding and tampuhan 🙄 I hope we keep trying and keep understanding each other. If ever the day or time comes na hindi mo alam how much I love you, edi basahin mo to, edi wow. happy monthsaryI love you. mahal kita sobra— palagi’t lagi.
+                </div>
+
+
+                       <div class="final-heart">
+
+                          ♡ please, be my last :)
+
+                </div>
+
+
+            </section>
+
+
+        </div>
+
+
+    </article>
+
+
+</main>
+
+
+
+<script>
+
+/* =====================================================
+   SCROLL REVEAL
+===================================================== */
+
+const revealElements =
+    document.querySelectorAll(
+        ".reveal"
+    );
+
+
+const observer =
+    new IntersectionObserver(
+
+        (entries) => {
+
+            entries.forEach(
+                (entry) => {
+
+                    if (
+                        entry.isIntersecting
+                    ) {
+
+                        entry.target
+                            .classList
+                            .add(
+                                "visible"
+                            );
+
+                    }
+
+                }
+            );
+
+        },
+
+        {
+
+            threshold:
+                0.15
+
+        }
+
+    );
+
+
+revealElements.forEach(
+
+    (element) => {
+
+        observer.observe(
+            element
+        );
+
+    }
+
+);
+
+
+
+/* =====================================================
+   HIDE SCROLL INDICATOR
+===================================================== */
+
+const scrollIndicator =
+    document.getElementById(
+        "scrollIndicator"
+    );
+
+
+window.addEventListener(
+
+    "scroll",
+
+    () => {
+
+        if (
+            window.scrollY > 100
+        ) {
+
+            scrollIndicator
+                .classList
+                .add(
+                    "hide"
+                );
+
+        }
+
+        else {
+
+            scrollIndicator
+                .classList
+                .remove(
+                    "hide"
+                );
+
+        }
+
+    }
+
+);
+
+</script>
+
+
+</body>
+</html>
